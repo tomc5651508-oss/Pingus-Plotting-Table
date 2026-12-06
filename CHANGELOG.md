@@ -1,5 +1,12 @@
 # Changelog
 
+## Release1.3.0 (2026-12-06)
+
+- **Add real airfields by their coordinates:** on the Airfields step, **Add by coordinates** takes one airfield per line, a name then its position, in any common format (decimal, degrees-minutes-seconds, or the run-together form of old navigation tables), with an optional heading, length and side. Long lists load from a `.yaml` or `.json` file (examples in `docs\examples\airfields`). Typed airfields stay on their coordinates when you move the map box or press Align strips, and overlapping airfields show both and ask which to keep.
+- **Move strips and towns exactly:** arrow keys move the selected strip or town 100 m (Shift 1 km, Ctrl 10 m), Shift-drag keeps to one line, and a metre grid that matches the game's own grid can be snapped to.
+- **The whole app in 8 languages:** every screen in German, French, Italian, Polish, Russian, Turkish, Chinese and Japanese.
+- **Fixes:** long airfields just over 3 km apart on a slope no longer stop the build; airfields that can't be placed are all named at once, each with why; airfields on low coasts are laid where you put them, and one on a lake or wide river is moved ashore; a new bake no longer picks up leftovers from an earlier bake, another map or an older game version (9 fixes); Hong Kong and Macau OpenStreetMap downloads work again; rebuilding the in-game map picks up map outline changes; updating from 1.2.3 downloads only the files that changed.
+
 ## Release1.2.3 (2026-11-26)
 
 - **GB Mod Loader for the 25 Nov IL-2 update:** the game update stopped GB Mod Loader 1.5.0, so no modified map loaded. The Plotting Table now ships GB Mod Loader 1.6.0 and loosemaps 1.0.3 (Dusty's fix, the same files Jungle Hawks v2.5 ships), with the Jungle Hawks multiplayer and dedicated-server settings in gbml.ini.
